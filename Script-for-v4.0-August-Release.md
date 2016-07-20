@@ -18,7 +18,7 @@
 -Towards the bottom of the page under Postman section, click link to import SkySync Shared Collection   
 -Since you have Postman open, it will automatically import   
 -Verify in Postman by clicking on Collections which is located on the left side under the search bar   
--Collection will be SkySync with 4 folders: Authenticate, Connections, Jobs, Security   
+-Collection will be SkySync with 4 directories: Authenticate, Connections, Jobs, Security   
 
 
 
