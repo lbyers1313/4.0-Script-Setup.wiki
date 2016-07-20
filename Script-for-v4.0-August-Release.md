@@ -8,17 +8,17 @@
 -Artifacts tab > SkySync.zip   
 
 3. Import SkySync.postman_environment.json into Postman   
--File is located here https://github.com/portalarchitects/skysync-vnext/tree/develop/Developers   
--If you do not have Git installed, you will need to copy the file to notepad and save locally with the same title   
+-File is located here https://github.com/portalarchitects/skysync-vnext/tree/develop/Developers     
+-If you do not have Git installed, you will need to copy the file to notepad and save locally with the same title      
 -In Postman, top right drop down select Manage Environments (drop down defaults to No Environment)   
 -Manage Environments > Import   
 
 4. Import SkySkync Collection   
--Goto https://github.com/portalarchitects/skysync-vnext/tree/develop/Developers
--Towards the bottom of the page under Postman section, click link to import SkySync Shared Collection
--Since you have Postman open, it will automatically import
--Verify in Postman by clicking on Collections which is located on the left side under the search bar
--Collection will be SkySync with 4 folders: Authenticate, Connections, Jobs, Security
+-Goto https://github.com/portalarchitects/skysync-vnext/tree/develop/Developers   
+-Towards the bottom of the page under Postman section, click link to import SkySync Shared Collection   
+-Since you have Postman open, it will automatically import   
+-Verify in Postman by clicking on Collections which is located on the left side under the search bar   
+-Collection will be SkySync with 4 folders: Authenticate, Connections, Jobs, Security   
 
 
 
