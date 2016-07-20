@@ -1,5 +1,5 @@
 ##Setting up your test environment
-1. Install Postman, a tool for testing webservices
+1. Install Postman, a tool for testing webservices   
 -Chrome Web Store   
 -https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop   
 
@@ -20,5 +20,7 @@
 -Verify in Postman by clicking on Collections which is located on the left side under the search bar   
 -Collection will be SkySync with 4 directories: Authenticate, Connections, Jobs, Security   
 
-
+5. Launch Powershell   
+-change directory to where your binaries are located   
+-launch SkySync using .\skysync.exe
 
