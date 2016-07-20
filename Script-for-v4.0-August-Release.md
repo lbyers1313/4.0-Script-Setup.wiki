@@ -32,3 +32,6 @@
 -Generate license using .\skysync.exe license generate   
 -This will generate a license in the correct spot with all features enabled   
 
+8. Create default user   
+-Create a default user using .\skysync.exe users add admin $env:SKYSYNC_ADMIN_PASSWORD Administrator   
+-Where SKYSYNC_ADMIN_PASSWORD is just an environment variable and "Administrator" is the display name   
