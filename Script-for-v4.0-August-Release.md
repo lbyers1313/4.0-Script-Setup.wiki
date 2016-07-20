@@ -23,4 +23,5 @@
 5. Launch Powershell   
 -change directory to where your binaries are located   
 -launch SkySync using .\skysync.exe
+-create the database using .\skysync.exe db install
 
