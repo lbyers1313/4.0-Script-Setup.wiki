@@ -35,3 +35,5 @@
 8. Create default user   
 -Create a default user using .\skysync.exe users add admin $env:SKYSYNC_ADMIN_PASSWORD Administrator   
 -Where SKYSYNC_ADMIN_PASSWORD is just an environment variable and "Administrator" is the display name   
+
+Now you are running. Open PostMan and continue to the next section   
