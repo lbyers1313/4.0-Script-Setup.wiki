@@ -21,8 +21,7 @@
 -Collection will be SkySync with 4 directories: Authenticate, Connections, Jobs, Security   
 
 5. Launch Powershell   
--change directory to where your binaries are located   
--launch SkySync using .\skysync.exe   
+-change directory to where your binaries are located     
 
 6. Create your database   
 -create the database using .\skysync.exe db install   
@@ -34,6 +33,9 @@
 
 8. Create default user   
 -Create a default user using .\skysync.exe users add admin $env:SKYSYNC_ADMIN_PASSWORD Administrator   
--Where SKYSYNC_ADMIN_PASSWORD is just an environment variable and "Administrator" is the display name   
+-Where SKYSYNC_ADMIN_PASSWORD is just an environment variable and "Administrator" is the display name  
+
+9. Start SkySync
+-launch SkySync using .\skysync.exe    
 
 Now you are running. Open PostMan and continue to the next section   
