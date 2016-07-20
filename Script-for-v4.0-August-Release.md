@@ -23,5 +23,12 @@
 5. Launch Powershell   
 -change directory to where your binaries are located   
 -launch SkySync using .\skysync.exe   
+
+6. Create your database   
 -create the database using .\skysync.exe db install   
+
+7. Generate your license   
+-Right now, it is not wired up to the license server   
+-Generate license using .\skysync.exe license generate   
+-This will generate a license in the correct spot with all features enabled   
 
